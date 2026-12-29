@@ -78,20 +78,26 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="980" height="447" alt="image" src="https://github.com/user-attachments/assets/4f85dc61-fcd6-497e-a371-f6702194edd9" />
+
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="788" height="361" alt="image" src="https://github.com/user-attachments/assets/82faacfd-645e-4b3b-9639-9c785daad02a" />
+<img width="721" height="288" alt="image" src="https://github.com/user-attachments/assets/9e2fb3cf-3811-4907-b53d-490c07602398" />
+
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="733" height="284" alt="image" src="https://github.com/user-attachments/assets/e4e360c7-0871-4bb8-9a7a-51f1fc1514cd" />
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+_<img width="746" height="328" alt="image" src="https://github.com/user-attachments/assets/11c42c20-25e1-45e1-a8dc-18b6d3256e52" />
+> Me lembro que com base na carga horária do curso não daria para completar o curso dentro dos parâmetros passado para ele.
+<img width="755" height="346" alt="image" src="https://github.com/user-attachments/assets/17ab1dea-10de-453d-b760-c8c268364462" />
+
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Foi interessante estar por dentro de uma área onde convivemos o tempo todo, e entender tudo que tem por traz da I.A
